@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#081c1a" />
+  <meta name="description" content="Bình chọn tiết mục xuất sắc nhất tại 9 Sạch Year End Party." />
+  <title>9 Sạch YEP • Bình chọn trực tiếp</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="root"><div class="boot"><span class="boot-logo">9</span><p>Đang khởi động sân khấu...</p></div></div>
+  <script src="/config.js"></script>
+  <script>
+    // Chỉ tải SDK Supabase ở chế độ LIVE. Demo mở được khi chưa cấu hình và không có Internet.
+    if (window.NS_CONFIG && window.NS_CONFIG.supabaseUrl && window.NS_CONFIG.supabasePublishableKey) {
+      document.write('<script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"><\/script>');
+    }
+  </script>
+  <script defer src="/app.js"></script>
+</body>
+</html>
